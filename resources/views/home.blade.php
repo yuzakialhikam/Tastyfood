@@ -13,11 +13,11 @@
     <div class="logo">TASTY FOOD</div>
     <nav>
       <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Tentang</a></li>
-        <li><a href="#">Berita</a></li>
-        <li><a href="#">Galeri</a></li>
-        <li><a href="#">Kontak</a></li>
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">TENTANG</a></li>
+        <li><a href="#">BERITA</a></li>
+        <li><a href="#">GALERI</a></li>
+        <li><a href="#">KONTAK</a></li>
       </ul>
     </nav>
   </header>
@@ -26,60 +26,80 @@
   <section class="hero">
     <div class="hero-text">
       <h2>HEALTHY</h2>
-      <h3>TASTY FOOD</h3>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
-      <a href="#" class="btn">Tentang Kami</a>
+      <h3><strong>TASTY FOOD</strong></h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus ornare, augue eu rutrum commodo, dui diam convallis arcu, eget consectetur ex sem eget lacus. Nullam vitae dignissim neque, vel luctus ex. Fusce sit amet viverra ante.</p>
+      <a href="#" class="btn">TENTANG KAMI</a>
     </div>
     <div class="hero-image">
       <img src="{{ asset('ASET/img-4-2000x2000.png') }}" alt="Healthy Food" />
     </div>
   </section>
 
-  <!-- Tentang Kami -->
-  <section class="tentang">
-    <h3>TENTANG KAMI</h3>
-    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
-  </section>
+  @include('Tentang')
+
 
   <!-- Kategori Makanan -->
-  <section class="kategori">
-    <div class="card"><img src="{{ asset('ASET/anh-nguyen-kcA-c3f_3FE-unsplash.jpg') }}" alt=""><h4>LOREM IPSUM</h4></div>
-    <div class="card"><img src="{{ asset('ASET/img-2.png') }}" alt=""><h4>LOREM IPSUM</h4></div>
-    <div class="card"><img src="{{ asset('ASET/img-3.png') }}" alt=""><h4>LOREM IPSUM</h4></div>
-    <div class="card"><img src="{{ asset('ASET/img-4.png') }}" alt=""><h4>LOREM IPSUM</h4></div>
-  </section>
+<section class="kategori">
+  <div class="card">
+    <img src="{{ asset('ASET/anh-nguyen-kcA-c3f_3FE-unsplash.jpg') }}" alt="">
+    <h4>LOREM IPSUM</h4>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus ornare, augue eu rutrum commodo.</p>
+  </div>
+  <div class="card">
+    <img src="{{ asset('ASET/img-2.png') }}" alt="">
+    <h4>LOREM IPSUM</h4>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus ornare, augue eu rutrum commodo.</p>
+  </div>
+  <div class="card">
+    <img src="{{ asset('ASET/img-3.png') }}" alt="">
+    <h4>LOREM IPSUM</h4>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus ornare, augue eu rutrum commodo.</p>
+  </div>
+  <div class="card">
+    <img src="{{ asset('ASET/img-4.png') }}" alt="">
+    <h4>LOREM IPSUM</h4>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus ornare, augue eu rutrum commodo.</p>
+  </div>
+</section>
 
-  <!-- Berita -->
-  <section class="berita">
-    <div class="container-berita">
-      <div class="berita-kiri">
-        <img src="{{ asset('ASET/fathul-abrar-T-qI_MI2EMA-unsplash.jpg') }}" alt="Berita Utama">
-        <div class="berita-konten">
-          <h3>LOREM IPSUM DOLOR SIT AMET</h3>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
-          <a href="#" class="btn-link">Baca Selengkapnya</a>
-        </div>
-      </div>
-      <div class="berita-kanan">
-        <div class="berita-item">
-          <img src="{{ asset('ASET/sanket-shah-SVA7TyHxojY-unsplash.jpg') }}" alt="Thumbnail Berita">
-          <p>Berita singkat pertama tentang topik yang sedang tren.</p>
-        </div>
-        <div class="berita-item">
-          <img src="{{ asset('ASET/sebastian-coman-photography-eBmyH7oO5wY-unsplash.jpg') }}" alt="Thumbnail Berita">
-          <p>Update informasi terbaru seputar makanan sehat.</p>
-        </div>
-        <div class="berita-item">
-          <img src="{{ asset('ASET/jimmy-dean-Jvw3pxgeiZw-unsplash.jpg') }}" alt="Thumbnail Berita">
-          <p>Tips memasak cepat dan sehat untuk keluarga.</p>
-        </div>
-        <div class="berita-item">
-          <img src="{{ asset('ASET/luisa-brimble-HvXEbkcXjSk-unsplash.jpg') }}" alt="Thumbnail Berita">
-          <p>Menu baru akan diluncurkan minggu depan.</p>
-        </div>
+
+ <section class="berita" id="berita">
+  <h2 class="berita-title">BERITA KAMI</h2>
+  <div class="container-berita">
+
+    <!-- Berita Utama -->
+    <div class="berita-kiri">
+      <img src="{{ asset('ASET/fathul-abrar-T-qI_MI2EMA-unsplash.jpg') }}" alt="Main News">
+      <div class="berita-konten">
+        <h4>LOREM IPSUM DOLOR SIT AMET, CONSECTETUR ADIPISCING ELIT</h4>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque magna dignissim cursus tempus. Duis viverra mauris ut turpis elementum elementum. Aliquam rutrum posuere tellus et suscipit. Curabitur facilisis lectus vitae eros malesuada eleifend.</p>
+        <a href="#" class="btn-link">Read more</a>
       </div>
     </div>
-  </section>
+
+    <!-- Berita Kecil (Grid 2x2 Sebelah Kanan) -->
+    <div class="berita-kanan">
+      <div class="berita-grid">
+        @foreach ([
+          'sanket-shah-SVA7TyHxojY-unsplash.jpg',
+          'sebastian-coman-photography-eBmyH7oO5wY-unsplash.jpg',
+          'jimmy-dean-Jvw3pxgeiZw-unsplash.jpg',
+          'luisa-brimble-HvXEbkcXjSk-unsplash.jpg'
+        ] as $image)
+        <div class="berita-item">
+          <img src="{{ asset('ASET/' . $image) }}" alt="News">
+          <div>
+            <h5>LOREM IPSUM</h5>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <a href="#" class="btn-link">Read more</a>
+          </div>
+        </div>
+        @endforeach
+      </div>
+    </div>
+
+  </div>
+</section>
 
   <!-- Galeri -->
   <section class="galeri">
@@ -99,16 +119,16 @@
   <footer>
     <div class="footer-content">
       <div class="footer-about">
-        <h4>TASTY FOOD</h4>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+        <h4>Tasty Food</h4>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
       </div>
       <div class="footer-links">
-        <h4>Useful Links</h4>
+        <h4>Useful links</h4>
         <ul>
           <li><a href="#">Blog</a></li>
+          <li><a href="#">Hewan</a></li>
           <li><a href="#">Galeri</a></li>
           <li><a href="#">Testimonial</a></li>
-          <li><a href="#">Promo</a></li>
         </ul>
       </div>
       <div class="footer-privacy">
