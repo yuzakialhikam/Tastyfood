@@ -35,7 +35,13 @@
     </div>
   </section>
 
-  @include('Tentang')
+  <section class="tentang-home">
+  <h2>Tentang Kami</h2>
+  <p>
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus ornare, augue eu rutrum commodo, dui diam convallis arcu, eget consectetur ex sem eget lacus. Nullam vitae dignissim neque, vel luctus ex. Fusce sit amet viverra ante
+  </p>
+</section>
+
 
 
   <!-- Kategori Makanan -->

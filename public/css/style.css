@@ -125,121 +125,6 @@ a {
   color: #555;
   line-height: 1.6;
 }
-/* =======================
-   TASTY FOOD + IMAGE
-========================== */
-.about-description {
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-  gap: 40px;
-  margin-bottom: 60px;
-  flex-wrap: wrap;
-}
-
-.about-description > div {
-  flex: 1;
-  max-width: 500px;
-}
-
-.about-description .image-column {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  align-items: flex-start;
-}
-
-.about-description .image-column img {
-  width: 100%;
-  max-width: 250px;
-  height: 160px;
-  object-fit: cover;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-}
-
-/* =======================
-   VISION SECTION
-========================== */
-.about-vision {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 40px;
-  margin-bottom: 60px;
-  flex-wrap: wrap;
-}
-
-.about-vision .image-left {
-  display: flex;
-  gap: 20px;
-}
-
-.about-vision .image-left img {
-  width: 180px;
-  height: 180px;
-  object-fit: cover;
-  border-radius: 10px;
-}
-
-.about-vision .text-right {
-  max-width: 500px;
-}
-
-/* =======================
-   MISSION SECTION
-========================== */
-.about-mission {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 40px;
-  flex-wrap: wrap;
-  margin-bottom: 80px;
-}
-
-.about-mission .text-left {
-  max-width: 500px;
-}
-
-.about-mission .image-right img {
-  width: 380px;
-  height: 250px;
-  object-fit: cover;
-  border-radius: 10px;
-}
-
-/* =======================
-   RESPONSIVE
-========================== */
-@media (max-width: 768px) {
-  .about-description,
-  .about-vision,
-  .about-mission {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .about-description .image-column,
-  .about-vision .image-left,
-  .about-mission .image-right {
-    align-items: center;
-  }
-
-  .about-description .image-column img,
-  .about-vision .image-left img,
-  .about-mission .image-right img {
-    width: 100%;
-    height: auto;
-    max-width: 100%;
-  }
-
-  .about-description > div,
-  .about-vision .text-right,
-  .about-mission .text-left {
-    max-width: 100%;
-  }
-}
 
 /* =======================
    RESPONSIVE
@@ -327,82 +212,76 @@ a {
   font-weight: 600;
 }
 
-/* =======================
-   BERITA
-========================== */
+/* ===== SECTION BERITA ===== */
 .berita {
-  padding: 60px 40px;
-  background-color: #f9f9f9;
-  max-width: 1200px;
-  margin: 0 auto;
+  padding: 60px 20px;
+  background-color: #fff;
+  text-align: center;
 }
 
 .berita-title {
-  text-align: center;
-  font-size: 32px;
-  margin-bottom: 40px;
+  font-size: 20px;
   font-weight: bold;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
 }
 
+/* Container utama: kiri (berita utama) + kanan (grid berita kecil) */
 .container-berita {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
   gap: 30px;
-  align-items: flex-start;
-  flex-wrap: nowrap;
 }
 
+/* ===== BERITA UTAMA (KIRI) ===== */
 .berita-kiri {
-  flex: 0 0 58%;
-  background-color: #fff;
-  border-radius: 16px;
+  flex: 1 1 500px;
+  background-color: #f9f9f9;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  border-radius: 8px;
+  text-align: left;
   overflow: hidden;
-  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
-  display: flex;
-  flex-direction: column;
 }
 
 .berita-kiri img {
   width: 100%;
-  height: 260px;
+  height: 250px;
   object-fit: cover;
+  object-position: center;
+  display: block;
 }
 
 .berita-konten {
   padding: 20px;
-  flex-grow: 1;
-  display: flex;
-  flex-direction: column;
 }
 
 .berita-konten h4 {
-  font-size: 20px;
-  margin-bottom: 15px;
-  color: #222;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  line-height: 1.5;
+  text-transform: uppercase;
 }
 
 .berita-konten p {
-  font-size: 14px;
-  color: #555;
+  font-size: 12px;
+  color: #333;
   line-height: 1.6;
   margin-bottom: 15px;
 }
 
-.btn-link {
-  color: #f3b700;
-  font-weight: bold;
+.berita-konten .btn-link {
+  font-size: 11px;
+  color: #fbb03b;
   text-decoration: none;
-  margin-top: auto;
-  transition: color 0.3s;
 }
 
-.btn-link:hover {
-  color: #d49d00;
-}
-
+/* ===== BERITA KECIL (KANAN) ===== */
 .berita-kanan {
-  flex: 0 0 42%;
-  display: flex;
-  flex-direction: column;
+  flex: 1 1 500px;
 }
 
 .berita-grid {
@@ -412,49 +291,52 @@ a {
 }
 
 .berita-item {
-  background-color: #fff;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  background-color: #f9f9f9;
+  box-shadow: 0 0 8px rgba(0,0,0,0.05);
+  border-radius: 8px;
   overflow: hidden;
+  text-align: left;
   display: flex;
   flex-direction: column;
 }
 
 .berita-item img {
   width: 100%;
-  height: 130px;
+  height: 140px;
   object-fit: cover;
+  object-position: center;
+  display: block;
 }
 
-.berita-item > div {
+.berita-item div {
   padding: 12px;
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
 }
 
 .berita-item h5 {
-  font-size: 14px;
-  font-weight: bold;
+  font-size: 12px;
+  font-weight: 600;
   margin-bottom: 6px;
-  color: #222;
+  line-height: 1.3;
 }
 
 .berita-item p {
-  font-size: 12.5px;
-  color: #666;
-  line-height: 1.4;
-  margin-bottom: auto;
+  font-size: 10px;
+  color: #333;
+  margin-bottom: 10px;
+  line-height: 1.5;
 }
 
 .berita-item .btn-link {
-  margin-top: 8px;
-  font-size: 13px;
+  font-size: 9px;
+  color: #fbb03b;
+  text-decoration: none;
 }
 
-@media (max-width: 768px) {
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
   .container-berita {
     flex-direction: column;
+    align-items: center;
   }
 
   .berita-kiri,
@@ -466,7 +348,16 @@ a {
   .berita-grid {
     grid-template-columns: 1fr;
   }
+
+  .berita-kiri img {
+    height: 200px;
+  }
+
+  .berita-item img {
+    height: 120px;
+  }
 }
+
 
 /* =======================
    GALERI
